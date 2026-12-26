@@ -24,7 +24,7 @@ h1{
   from{transform: scale(1)}
   to{transform: scale(1.1)}
 }
-p{font-size:30px; color:white&black; font-weight:bold;}
+p{font-size:30px; color:white; font-weight:bold;}
 </style>
 </head>
 <body>
