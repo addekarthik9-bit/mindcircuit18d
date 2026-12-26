@@ -29,7 +29,7 @@ p{font-size:30px; color:white; font-weight:bold;}
 </head>
 <body>
 <h1>🎉 Welcome to the DevOps Training Hub 🎉</h1>
-<p>💥 Learn | Build | Deploy 💥</p>
-<p>✨ Nagumanchi Ka Colourful Welcome ✨</p>
+<p> Learn | Build | Deploy </p>
+<p>✨ Colourful Welcome ✨</p>
 </body>
 </html>
