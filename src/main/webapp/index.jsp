@@ -31,5 +31,5 @@ p{font-size:30px; color:white; font-weight:bold;}
 <h1>🎉 Welcome to the DevOps Training Hub 🎉</h1>
 <p> Learn | Build | Deploy </p>
 <p>✨ Colourful Welcome ✨</p>
-</body>
+<p>Auto Deploy Working</p>
 </html>
